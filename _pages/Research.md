@@ -28,10 +28,10 @@ Accepted/Published Papers
 
 Papers Under Review/Revision
 ======   
+* Wang H., Xie K., Kim, SJ., Chen, W., Wei Z. "Should Digital Platforms Share Data with Governments? Evidence from Airbnb"
+   * _Invited to Revise and resubmit at Information Systems Research_ 
 * Shimao, H., Khern-am-nuai, W., and Kim, SJ. "Collective AI can Amplify Tiny Perturbations into Divergent Decisions"
    * _Under Review at Science_ 
-* Wang H., Xie K., Kim, SJ., Chen, W., Wei Z. "Should Digital Platforms Share Data with Governments? Evidence from Airbnb"
-   * _Revised and resubmitted at Information Systems Research_ 
 * Kim, SJ., Xie K., Chen, W., Wei Z. “Beyond the Stay: How Short-term Rentals Reshape Residential Real Estate Investment."
    * _Reject and resubmit at MIS Quarterly_
    
