@@ -27,11 +27,13 @@ Accepted/Published Papers
 
 
 Papers Under Review/Revision
-======   
+====== 
+* Kim, SJ. and Siebert, R. ``Going Solo: How Single-Person Households Shape the Housing Market"
+  *  _Under Review at Journal of Real Estate Finance and Economics_  
+* Shimao, H., Khern-am-nuai, W., and Kim, SJ. "Collective AI can Amplify Tiny Perturbations into Divergent Decisions"
+   * _Under Review at Nature_
 * Wang H., Xie K., Kim, SJ., Chen, W., Wei Z. "Should Digital Platforms Share Data with Governments? Evidence from Airbnb"
    * _Invited to Revise and resubmit at Information Systems Research_ 
-* Shimao, H., Khern-am-nuai, W., and Kim, SJ. "Collective AI can Amplify Tiny Perturbations into Divergent Decisions"
-   * _Under Review at Science_ 
 * Kim, SJ., Xie K., Chen, W., Wei Z. “Beyond the Stay: How Short-term Rentals Reshape Residential Real Estate Investment."
    * _Reject and resubmit at MIS Quarterly_
    
@@ -43,8 +45,8 @@ Working Papers
 * To Sell or to Buy? A Structural Analysis of Multi-Level Marketing Compensation 
   * with Byungyeon Kim, Wreeto Kar, and S. Siddarth 
 
-* Going Solo: How Single-Person Households Shape the Housing Market
-  * with Ralph Siebert
+<!-- * Going Solo: How Single-Person Households Shape the Housing Market
+  * with Ralph Siebert -->
  
 * Spillover Effects of Minimum Wage Policies on Gig-Workers: Evidence from Multi-level Marketing
    * with Dinesh Puranam, Wreeto Kar, and S. Siddarth
